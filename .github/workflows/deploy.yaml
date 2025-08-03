@@ -15,7 +15,8 @@ jobs:
 
     steps:
     - name: Checkout Repo
-      uses: actions/checkout@v4
+      uses: actions/cherry
+    
 
     - name: Deploy
       uses: DefangLabs/defang-github-action@v1.1.0
